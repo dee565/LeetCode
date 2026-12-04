@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/dee565/LeetCode/tree/master/0289-game-of-life) |
 | [0322-coin-change](https://github.com/dee565/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/dee565/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/dee565/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0414-third-maximum-number](https://github.com/dee565/LeetCode/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/dee565/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/dee565/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -524,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/dee565/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dee565/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/dee565/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/dee565/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/dee565/LeetCode/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/dee565/LeetCode/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/dee565/LeetCode/tree/master/0743-network-delay-time) |
@@ -571,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/dee565/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/dee565/LeetCode/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/dee565/LeetCode/tree/master/0289-game-of-life) |
+| [0407-trapping-rain-water-ii](https://github.com/dee565/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/dee565/LeetCode/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/dee565/LeetCode/tree/master/0867-transpose-matrix) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/dee565/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -681,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/dee565/LeetCode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/dee565/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/dee565/LeetCode/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/dee565/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/dee565/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/dee565/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dee565/LeetCode/tree/master/0785-is-graph-bipartite) |
