@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/dee565/LeetCode/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/dee565/LeetCode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/dee565/LeetCode/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/dee565/LeetCode/tree/master/0420-strong-password-checker) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dee565/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/dee565/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/dee565/LeetCode/tree/master/0551-student-attendance-record-i) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/dee565/LeetCode/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/dee565/LeetCode/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/dee565/LeetCode/tree/master/0409-longest-palindrome) |
+| [0420-strong-password-checker](https://github.com/dee565/LeetCode/tree/master/0420-strong-password-checker) |
 | [0680-valid-palindrome-ii](https://github.com/dee565/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0781-rabbits-in-forest](https://github.com/dee565/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/dee565/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/dee565/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dee565/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/dee565/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0420-strong-password-checker](https://github.com/dee565/LeetCode/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/dee565/LeetCode/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/dee565/LeetCode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/dee565/LeetCode/tree/master/1514-path-with-maximum-probability) |
